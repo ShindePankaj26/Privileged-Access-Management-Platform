@@ -1,5 +1,5 @@
 
-# SecureVault PAM
+# Privileged Access Management Platform
 ### Open-Source Privileged Access Management Simulation
 
 SecureVault PAM is a Python-based Privileged Access Management (PAM) simulation designed to demonstrate how organizations securely manage privileged accounts, control administrative access, protect credentials, automate password rotation, monitor privileged sessions, and maintain security audit trails.
@@ -326,7 +326,8 @@ Use only authorized systems and isolated lab environments for testing.
 
 Cybersecurity | Privileged Access Management | IAM | SOC
 
-GitHub: https://github.com/ShindePankaj26
+
+
 
 LinkedIn: https://www.linkedin.com/in/pankaj-prakash-shinde-421889352/
 
